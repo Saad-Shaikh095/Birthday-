@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday </title>
+  <link rel="stylesheet" href="style.css" />
+  <audio id="blowSound" src="blow.mp3"></audio>
+  <audio id="popSound" src="pop.mp3"></audio>
+  <audio id="bgMusic" src="dooron-dooron-unplugged-dooron-dooron-unplugged-128-kbps_Qn0SGKXe.mp3" preload="auto"></audio>
+  
+</head>
+<body>
+  <!-- Floating background particles -->
+  <div class="bg-particles"></div>
+
+  <!-- Page 1: Landing -->
+  <section id="landing-page" class="screen active">
+    <div class="landing-content">
+      <div class="glass-card">
+       
+        <h1 class="main-title">Happy Birthday <span>SAAD</span></h1>
+        <p class="sub-text">
+          A little surprise is waiting for you.
+        </p>
+        <button id="surpriseBtn" class="surprise-btn">Surprise 🎁</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 2: Balloon Game -->
+  <section id="game-page" class="screen">
+    <div class="game-overlay"></div>
+
+    <div class="top-title">
+      <h2>Pop the balloons please</h2>
+    </div>
+
+    <div id="balloon-container" class="balloon-container"></div>
+
+    <div id="final-message" class="final-message hidden">
+      <h1>Happy Birthday dear Saaduu!!! 💖🎂</h1>
+      <p>Wishing you a lots of happiness, success, laughter and a wonderful year ahead.✨</p>
+      <p> Blessed and very lucky to have you in my life.</p>
+     <button id="continueBtn" class="next-btn">
+    Continue ✨
+      </button>
+    </div>
+
+
+    <canvas id="confetti-canvas"></canvas>
+  </section>
+  <!-- Cake Page -->
+<section id="cake-page" class="screen">
+  <div class="cake-page-content">
+    <h2 class="cake-title">Make a Wish ✨</h2>
+    <p class="cake-subtitle">Click the cake to cut it 🎂</p>
+
+    <div id="cakeWrapper" class="cake-wrapper">
+  <div id="cake" class="cake">
+
+    <!-- candles -->
+    <div class="candles">
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+    </div>
+
+    <!-- cake body -->
+    <div class="cake-body">
+
+  <div class="cake-half left-half">
+    <div class="cake-top"></div>
+    <div class="icing"></div>
+    <div class="middle-layer"></div>
+    <div class="bottom-layer"></div>
+  </div>
+
+  <div class="cake-half right-half">
+    <div class="cake-top"></div>
+    <div class="icing"></div>
+    <div class="middle-layer"></div>
+    <div class="bottom-layer"></div>
+  </div>
+
+</div>
+
+  </div>
+</div>
+
+<!-- ADD THIS BELOW CAKE -->
+<button id="nextSurpriseBtn" class="next-btn hidden">
+  One More Surprise 🎁
+</button>
+  </div>
+</section>
+
+<section id="message-page" class="screen">
+ <div class="message-page-content">
+
+  <!-- LEFT PHOTOS -->
+  <div class="photo-column">
+    <img src="photo 1.png">
+    <img src="photo 4.png">
+    <img src="photo 3.png">
+  </div>
+
+  <!-- CENTER TEXT -->
+  <div class="text-center">
+    <h2 class="message-title">For You 💖</h2>
+
+    <div class="typed-box">
+      <p id="typedMessage"></p>
+    </div>
+  </div>
+
+  <!-- RIGHT PHOTOS -->
+  <div class="photo-column">
+    <img src="photo 2.png">
+    <img src="photo 6.png">
+    <img src="photo 5.png">
+  </div>
+
+</div>
+</section>
+<section id="video-page" class="screen">
+  <div class="video-page-content">
+
+    <h2>💖 One Last Surprise</h2>
+
+    <video id="finalVideo" controls>
+      <source src="finalvideo.mp4" type="video/mp4">
+    </video>
+
+  </div>
+</section>
+  <script src="script.js">
+
+
+  </script>
+</body>
+</html>                
